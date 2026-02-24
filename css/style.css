@@ -1,0 +1,2047 @@
+
+@font-face {
+    font-family: LatoBold;
+    src: url(../fonts/LatoBold.ttf);
+    font-weight: normal;
+    font-style: normal; }
+@font-face {
+    font-family:Helveticaneuecyr-Light;
+    src: url(../fonts/Helveticaneuecyr-Light.otf);
+    font-weight: normal;
+    font-style: normal; }
+@font-face {
+    font-family:Helveticaneuecyr-Bold;
+    src: url(../fonts/Helveticaneuecyr-Bold.otf);
+    font-weight: normal;
+    font-style: normal; }
+@font-face {
+    font-family:Helveticaneuecyr-Medium;
+    src: url(../fonts/Helveticaneuecyr-Medium.otf);
+    font-weight: normal;
+    font-style: normal; }
+@font-face {
+    font-family:Oswald-Bold;
+    src: url(../fonts/Oswald-Bold.ttf);
+    font-weight: normal;
+    font-style: normal; }
+@font-face {
+    font-family:Helveticaneuecyr-Roman;
+    src: url(../fonts/Helveticaneuecyr-Roman.otf);
+    font-weight: normal;
+    font-style: normal; }
+
+html {
+    position: relative;
+    min-height: 100%; }
+
+article, aside, details, figcaption, figure, footer, header, hgroup, main, nav, section, summary {
+    display: block; }
+
+.container-fluid {
+    padding-right: 0;
+    padding-left: 0; }
+
+.container {
+    max-width: 1170px;
+    padding-left: 0;
+    padding-right: 0; }
+
+.row {
+    margin-right: 0;
+    margin-left: 0;
+    padding-left: 0;
+    padding-right: 0; }
+
+a {
+    text-decoration: none;
+    border-color: transparent; }
+
+:active, :hover, :focus {
+    outline: 0;
+    outline-offset: 0; }
+
+a:active, a:focus {
+    outline: none; }
+
+input {
+    outline: 0 !important; }
+
+button:active, button:focus {
+    outline: none; }
+
+.form-control:focus,
+.btn:focus {
+    outline: 0;
+    box-shadow: none; }
+
+button::-moz-focus-inner {
+    border: 0; }
+
+input {
+    outline: none; }
+.transition {
+    transition: 0.7s; }
+
+input:-webkit-autofill {
+    -webkit-box-shadow: inset 0 0 0 50px #fff !important;
+    -webkit-text-fill-color: #303549 !important;
+    color: #303549 !important; }
+
+/*for placeholder*/
+/*::-webkit-input-placeholder {color:#c0392b;  font-size: 1rem; }*/
+/*::-moz-placeholder          {color:#c0392b; font-size: 1rem; }!* Firefox 19+ *!*/
+/*:-moz-placeholder           {color:#c0392b;  font-size: 1rem; }!* Firefox 18- *!*/
+/*:-ms-input-placeholder      {color:#c0392b;  font-size: 1rem; }*/
+
+
+body {
+    font-family:Helveticaneuecyr-Roman, sans-serif;
+}
+
+.wrapper {
+    position: relative;
+    min-width: 320px;
+    max-width: 100%;
+    min-height: 100%;
+    margin-bottom: 25rem;
+    height: 100%; }
+
+.header{
+    background: url("../img/png/header-bg1.png");
+    background-size: 100% 100%;
+    padding: 4.3rem 0;
+}
+
+.header-menu{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.footer-logo img,
+.logo img{
+    float: left;
+    padding: 0 1rem 0 0;
+}
+.footer-logo a,
+.logo a{
+    display: block;
+}
+.footer-logo a:hover,
+.logo a:hover{
+   text-decoration: none;
+}
+.footer-logo p,
+.logo a p{
+    font-family:Helveticaneuecyr-Roman, sans-serif;
+    font-size: 1.9rem;
+    color:#324c70;
+    text-transform: uppercase;
+    overflow: hidden;
+}
+.footer-logo p span,
+.logo a p span{
+    font-family:Helveticaneuecyr-Bold, sans-serif;
+}
+.menu .navbar-dark .navbar-nav .nav-link {
+    color: #324c70;
+    font-size: 13px;
+    text-transform: uppercase;
+    padding: 0 2rem;
+}
+.menu .navbar-dark .navbar-nav .nav-link:hover {
+    color: #10ab5e;
+}
+.registration{
+    display: inline-flex;
+}
+.registration svg{
+    fill: #10ab5e;
+    width: 1.2rem;
+    height: 1.2rem;
+    float: left;
+    margin: 0 0.3rem;
+}
+.registration p {
+    display: initial;
+    font-size: 1rem;
+    color: #10ab5e;
+    border-bottom: 1px dotted #10ab5e;
+    height: 20px;
+}
+.registration a:hover{
+    text-decoration: none;
+}
+.registration a:hover p{
+    text-decoration: none;
+    color:#2a3f5e;
+}
+.registration a:hover svg{
+    fill:#2a3f5e;
+}
+.language{
+    font-size: 1rem;
+    color: #bdc3cd;
+}
+.header-title{
+    margin: 11.5rem 0;
+    text-align: center;
+}
+.header-title h1{
+    font-family: LatoBold, sans-serif;
+    font-size: 3.1rem;
+}
+.header-title hr{
+    height: 2.6rem;
+    width: 1px;
+    background: #00a15c;
+    margin-top: 0.3rem;
+}
+.header-title h4{
+    text-transform: uppercase;
+    font-size: 1.2rem;
+    margin: 0 0 2.5rem 0;
+    color:#2a3f5e;
+}
+.header-title h4 span{
+    font-family:Helveticaneuecyr-Bold, sans-serif;
+}
+.qualify a, .popup-form button, .qualification-text a, .selection-table .table td a, .contact-form button, .login-header button,
+.header-title a{
+    display: inline-block;
+    color:#fff;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    background-image: linear-gradient(to top left,  #00a15c, #2ebf60);
+    border-radius: 40px;
+    padding: 1.2rem 3.5rem;
+    letter-spacing: 2px;;
+}
+.qualify a:hover, .popup-form button:hover, .qualification-text a:hover, .selection-table .table td a:hover, .contact-form button:hover, .login-header button:hover,
+.header-title a:hover{
+    text-decoration: none;
+    background-image: linear-gradient(to top right,  #00a15c, #2ebf60);
+}
+
+/*get-account*/
+.qualification-text,
+.get-account-text {
+    font-family: Helveticaneuecyr-Light, sans-serif;
+    background: #6382ae;
+    color: #fff;
+    font-size: 20px;
+    text-align: center;
+    padding: 2rem 0 0;
+    border-radius: 5px;
+    line-height: 23px;
+    border-bottom: 7px solid #e2e6eb;
+    margin: -5.5rem 0 5rem;
+}
+.qualification-text div,
+.get-account-text div{
+    background: #c9d0da ;
+    height: 7px;
+}
+.get-account-text svg {
+    width: 3rem;
+    height: 3.1rem;
+    fill: #324c70;
+    padding: 0.4rem;
+    background-image: linear-gradient(to left,  #6584af, #4971aa);
+    border: 5px solid #324c70;
+    border-radius: 50%;
+    transform: rotate(90deg);
+    margin: 2rem 0 -1.4rem 0;
+}
+
+.get-account-title{
+    padding: 1.1rem 0 6.2rem 0;
+}
+.get-account-title h1{
+    text-align: center;
+    font-size: 3.1rem;
+    color: #212832;
+    margin: 0 0 4rem 0;
+}
+.get-account-title h1 span{
+    font-family:Helveticaneuecyr-Bold, sans-serif;
+}
+.get-account-item{
+    background: #f9fffb;
+    padding: 0;
+    border-radius: 5px;
+    border-bottom: 9px solid #c9d0da;
+}
+.get-account-item .border-down{
+    background: #8ddca9;
+    height: 9px;
+    margin-top: 2rem;
+}
+.get-account-block2,
+.get-account-block{
+    display: flex;
+    justify-content: flex-start;
+    padding: 4rem 2rem 0;
+    margin-bottom: 2rem;
+}
+.get-account-block2{
+    margin-bottom: 1rem;
+}
+.get-account-block2 h3,
+.get-account-block h3 {
+    display: table;
+    margin: -1.5rem 0 1rem 0;
+    font-family: Oswald-Bold, sans-serif;
+    font-size: 12rem;
+    text-shadow: 0 0 10px #2ebf60;
+    background: linear-gradient(180deg, #2ebf60, #00a15c );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.get-account-block2 h3{
+    text-shadow: 0 0 10px #6483ae;
+    background: linear-gradient(180deg, #466fa9, #6483ae );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+}
+.get-account-item-img{
+    margin-left: 2rem;
+}
+.get-account-item-img{
+    width: 3.2rem;
+    height: 3.2rem;
+}
+.get-account-item-img p {
+    font-family: Helveticaneuecyr-Light, sans-serif;
+    color: #324c70;
+    font-size: 1.2rem;
+    margin: 1.8rem 0 0.6rem 0;
+    text-transform: uppercase;
+}
+.get-account-item-img h5{
+    font-family:Helveticaneuecyr-Bold, sans-serif;
+    color:#2ebf60;
+    font-size: 3.1rem;
+}
+.dashboard ul li,
+.get-account-item ul li{
+    list-style: none;
+    padding: 1.5rem 2rem;
+}
+.dashboard ul li img,
+.get-account-item ul li img{
+    float: left;
+    margin-right: 1rem;
+}
+.dashboard ul li p,
+.get-account-item ul li p{
+    font-family:Helveticaneuecyr-Light, sans-serif;
+    font-size: 1.1rem;
+    color:#2b3b53;
+    overflow: hidden;
+    line-height: 24px;
+}
+.get-account-item2{
+    border-bottom:9px solid #c6d3e4;
+}
+.get-account-item2 .border-down{
+    background: #a0b5d1;
+    height: 9px;
+    margin-top: 0.5rem;
+}
+.get-account-item2 h5{
+    color:#476fa9;
+}
+.get-account-item ul li h5{
+    font-family:Helveticaneuecyr-Bold, sans-serif;
+    font-size: 1.1rem;
+    color:#2b3b53;
+}
+
+
+/*END get-account*/
+
+/*live-account*/
+.live-account{
+    background: url("../img/png/bg-middle.png");
+    background-size: 100% 100%;
+    padding: 4rem 0;
+    text-align: center;
+}
+.dashboard h1, .qualify h1, .ql-advantages h1,
+.live-account h1{
+    font-size: 3.1rem;
+    color:#fff;
+    margin-bottom: 5rem;
+}
+.dashboard h1 span, .qualify h1 span,
+.live-account h1 span{
+    font-family:Helveticaneuecyr-Bold, sans-serif;
+}
+.about-advantages,
+.live-account-item{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.about-advantages div,
+.live-account-item div{
+    position: relative;
+    text-align: center;
+    background: #2c415f;
+    border-radius: 5px;
+    border-bottom: 7px solid #354e71;
+    padding: 0;
+    width: 16.8rem;
+    margin-top: 1rem;
+}
+.about-advantages div .border-down,
+.live-account-item div .border-down{
+    position: absolute;
+    bottom: 0;
+    background: #31496a;
+    height: 7px;
+    border: none;
+    border-radius: 0;
+}
+
+.about-advantages h3,
+.live-account-item  h3{
+    display: table;
+    margin: 1rem auto;
+    font-family: Oswald-Bold, sans-serif;
+    font-size: 5rem;
+    background: linear-gradient(180deg, #2ebf60, #00a15c );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.about-advantages div p,
+.live-account-item div p{
+    text-align: center;
+    padding: 1rem 1rem 2rem 1rem;
+    color: #fff;
+}
+.about-advantages div hr,
+.live-account-item div hr{
+    height: 2.6rem;
+    width: 1px;
+    background: #019f5c;
+    margin-top: 0.3rem;
+}
+
+/*END live-account*/
+
+/*crypto*/
+.crypto{
+    padding: 6.2rem 0;
+}
+.crypto h1{
+    font-size: 3.1rem;
+    color:#212832;
+    text-align: center;
+}
+.crypto h1 span{
+      font-family:Helveticaneuecyr-Bold, sans-serif;
+  }
+.crypto h5{
+    text-transform: uppercase;
+    color:#212832;
+    font-size: 1.2rem;
+    text-align: center;
+    margin: 2rem 0 5rem 0;
+}
+.crypto img{
+    width: 100%;
+}
+.crypto ul {
+    margin: 2rem 0 0 2rem;
+}
+.crypto ul li{
+    list-style: none;
+    padding: 1.5rem 0;
+}
+.crypto ul li hr {
+    box-sizing: content-box;
+    height: 0;
+    overflow: visible;
+    width: 3rem;
+    background: red;
+    margin-right: 1rem;
+    text-align: left;
+    float: left;
+}
+.crypto ul li p{
+    font-family:Helveticaneuecyr-Light, sans-serif;
+    color:#2b3b53;
+    font-size: 1.1rem;
+    overflow: hidden;
+    line-height: 24px;
+}
+/*END crypto*/
+
+/*dashboard*/
+.dashboard{
+    background: url("../img/png/bg-down.png");
+    background-size: 100% 100%;
+    padding: 4rem 0;
+}
+.dashboard h1{
+    text-align: center;
+}
+.dashboard-img img{
+    width: 100%;
+}
+.dashboard ul li p{
+    color:#fff;
+}
+.dashboard ul li{
+    padding: 1.3rem 2rem;
+}
+/*END dashboard*/
+
+/*carousel*/
+.carousel{
+    padding:10rem 0 5rem;
+}
+.carousel .carousel-user2,
+.carousel .carousel-user1 {
+    margin: 0 auto;
+    width: 500px;
+    height: auto;
+    background: #f9fffb;
+    border-bottom: 7px solid #bbeacc;
+    border-radius: 5px;
+}
+.carousel .carousel-user1 .border-down{
+    background: #8ddca9 ;
+    height: 7px;
+}
+.carousel .carousel-user2{
+    border-bottom: 7px solid #c6d3e4;
+}
+.carousel .carousel-user2 .border-down{
+    background: #a0b5d1 !important;
+    height: 7px;
+}
+.carousel .carousel-user {
+    padding: 3rem 2rem 2rem;
+}
+.carousel .carousel-user svg{
+    width: 55px;
+    height: 55px;
+    fill:#8ddca9;
+    float: left;
+    margin: 0.5rem 1rem 1rem;
+}
+.carousel .carousel-user2 svg{
+    fill:#c6d3e4;
+}
+.carousel .carousel-user h5{
+    font-family:Helveticaneuecyr-Light, sans-serif;
+    color:#324c70;
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    margin: 1rem 0 0.5rem 0;
+}
+.carousel .carousel-user h6{
+    font-family:Helveticaneuecyr-Medium, sans-serif;
+    color:#2b3b53;
+    font-size: 1.1rem;
+}
+.carousel .item ul li{
+    list-style: none;
+    line-height: 24px;
+    color:#2b3b53;
+    font-size: 1rem;
+    padding: 1rem 2rem;
+}
+
+/*carousel*/
+.owl-carousel .item {
+    margin: 0 auto;
+}
+.owl-carousel .owl-nav {
+    position: absolute;
+    top: 38%;
+    width: 100%;
+}
+.owl-nav button svg {
+    width: 27px;
+    height: 40px;
+}
+ .owl-next {
+    float: right;
+}
+ .owl-prev svg {
+    float: left;
+    transform: rotate(180deg);
+    margin-left: -2%;
+ }
+.owl-next svg:hover,
+.owl-prev svg:hover {
+     fill: #d5d9df;
+}
+
+/*END carousel*/
+.carousel hr{
+    height: 2.6rem;
+    width: 1px;
+    background: #00a15c;
+    margin-top: 10rem;
+}
+/*END carousel*/
+
+/*qualify*/
+.qualify{
+    background: url("../img/png/bg-qualify.png");
+    background-size: cover;
+    padding: 4rem 0;
+    text-align: center;
+    margin-bottom: 24rem;
+}
+.qualify h1{
+    margin-bottom: 1rem;
+}
+.qualify hr{
+    height: 2.6rem;
+    width: 1px;
+    background: #00a15c;
+}
+.qualify p{
+    color:#fff;
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+}
+.qualify p span{
+    font-family:Helveticaneuecyr-Bold, sans-serif;
+}
+/*END qualify*/
+
+
+
+
+/*END main*/
+
+footer{
+    background: url("../img/png/bg-footer.png");
+    background-size: contain;
+    padding: 4rem 0;
+    position: absolute;
+    bottom: 0;
+    height: 25rem;
+    width: 100%;
+}
+.footer-logo p {
+    color: #fff;
+}
+.footer-right{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    font-family: Helveticaneuecyr-Light, sans-serif;
+    background: #1b2533;
+    padding: 1rem 18%;
+    color:#fff;
+}
+.contact-form ul li,
+.contact-form ul li a,
+.footer-menu ul li a,
+.footer-menu ul li{
+    font-family: Helveticaneuecyr-Light, sans-serif;
+    list-style: none;
+    text-decoration: none;
+    padding: 1rem 1rem 0.5rem 0;
+    color:#fff;
+}
+.contact-form ul li a:hover,
+.footer-menu ul li a:hover,
+.footer-menu ul li:hover{
+    color: #1dad5e;
+}
+.contact-form ul li svg,
+.contact-form ul li a svg,
+.footer-menu ul li a svg,
+.footer-menu ul li svg{
+    fill:#1dad5e;
+    width: 22px;
+    height: 18px;
+    margin: 0 1rem 0 -2rem;
+}
+.footer-menu  .d-flex{
+    margin-top: 9rem;
+}
+.footer-menu  .d-flex li a svg{
+    fill: #424b57;
+    opacity: 0.7;
+    width: 30px;
+    height: 30px;
+}
+.footer-menu  .d-flex li a svg:hover{
+    fill:#1dad5e;
+}
+/*END footer*/
+
+
+
+/*about*/
+.header-cabinet{
+    padding: 2rem 0;
+}
+.about-block{
+    background: url("../img/png/bg-about.png");
+    background-size: 100% 100%;
+    padding: 4rem 0;
+}
+.about-block h1{
+    font-size: 3.1rem;
+    color: #fff;
+    margin:0 0  3rem 1rem;
+}
+.about-block img{
+    width: 100%;
+    margin-left: 2rem;
+}
+.about-target p,
+.about-block p{
+    font-family: Helveticaneuecyr-Light, sans-serif;
+    font-size: 1.1rem;
+    color: #fff;
+    margin: 0 0 1rem;
+    line-height: 24px;
+}
+.about-target{
+    background: url("../img/png/bg-target.png");
+    background-size: 108% 100%;
+}
+.about-target h1{
+    font-size: 3.1rem;
+    color: #fff;
+    margin: 3rem 0  3rem 1rem;
+}
+.about-target-content{
+    display: flex;
+}
+.about-target img{
+    width: 100%;
+}
+.about-target-text{
+    padding-bottom: 6rem;
+}
+.about-target-grafic{
+    background: url("../img/svg/grafic.svg");
+    background-size: cover;
+    width: 100%;
+    padding: 0 4rem 0 0;
+}
+
+.about-trade{
+    padding: 5rem 0;
+}
+.about-trade h1{
+    font-size: 3.1rem;
+    color: #212832;
+    margin: 0 0 3rem 0;
+    text-align: center;
+}
+.about-advantages div{
+    background: #fbfcfe;
+    border-bottom: 7px solid #c6d3e4;
+}
+.about-advantages div .border-down{
+    background: #a0b5d1;
+}
+.about-advantages div img,
+.live-account-item div img{
+    margin-top: 1rem;
+}
+.about-advantages div p{
+    color: #2b3b53;
+    line-height: 22px;
+}
+.about-advantages img{
+    width: 3.8rem;
+    height: 3.8rem;
+    /*text-shadow: 0 0 15px #2ebf60;*/
+}
+.form-check-input {
+    margin-top: 0;
+}
+.form-check{
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 0 0.5rem 0;
+}
+.form-check a {
+    color:#4b72aa;
+    font-size: 1rem;
+    text-decoration: none;
+}
+.form-check img {
+    width: 1rem;
+    height: 1rem;
+    margin: 0 0.5rem -0.1rem 0.5rem;
+}
+/*END about*/
+
+
+/*popup registration*/
+.reg-popup {
+    position: relative;
+    width: auto;
+    max-width: 770px;
+    margin: 20px auto;
+    background: #fff;
+    border-radius: 6px;
+    border-bottom: 7px solid #3e506a;
+}
+.reg-popup .border-down{
+    border-bottom: 7px solid #435c7f;
+}
+.reg-header{
+    background: url("../img/png/popup-header.png");
+    background-size: 100% 100%;
+    padding: 0 0 1rem 0;
+    text-align: center;
+}
+.mfp-close-btn-in .mfp-close {
+    color: #56749d;
+    margin: 1rem;
+    width: 1.5rem;
+}
+.mfp-close-btn-in .mfp-close:hover {
+    color: #2b3b53;
+    margin: 1rem;
+}
+.reg-header svg {
+    width: 3rem;
+    height: 3rem;
+    fill: #324c70;
+    padding: 0.4rem;
+    background-image: linear-gradient(to top, #6584af, #4971aa);
+    border: 5px solid #324c70;
+    border-radius: 52%;
+    margin: -2.5rem 0 -1.4rem 0;
+}
+.reg-header h4{
+    text-transform: uppercase;
+    color: #fff;
+    font-size: 1.9rem;
+    margin: 3rem 0 0;
+}
+.popup-form {
+    padding: 4.5rem 2.5rem;
+    text-align: center;
+}
+.popup-form h5{
+    font-family: Helveticaneuecyr-Bold, sans-serif;
+    font-size: 1.9rem;
+    color: #212832;
+    margin-bottom: 2.5rem;
+}
+.popup-form .form-control {
+    display: block;
+    width: 100%;
+    padding: 1.6rem;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #2a3d59;
+    text-align: center;
+    background-color: #fbfcfe;
+    border: 1px solid #6382ae;
+    border-radius: 40px;
+    transition: border-color .15s ease-in-out,box-shadow .15s ease-in-out;
+}
+.validation_error{
+    font-size: 12px;
+    color: red;
+}
+.popup-account{
+    background: #fbfcfe;
+    padding: 3rem 1rem;
+    border-radius: 0 0 5px 0;
+}
+.popup-account h5{
+    font-family: Helveticaneuecyr-Medium, sans-serif;
+    font-size: 1.1rem;
+    color: #212832;
+    margin-bottom: 1.5rem;
+}
+
+.switches{
+    display: flex;
+    justify-content: flex-start;
+}
+.switches p{
+    font-family: Helveticaneuecyr-Light, sans-serif;
+    margin: 1.3rem 0 1rem;
+    color:#2b3b53;
+}
+.popup-account form button{
+    display: inline-block;
+    color: #fff;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    background: #39557c;
+    border-radius: 40px;
+    padding: 1.2rem 2rem;
+    letter-spacing: 2px;
+    margin-top: 1rem;
+}
+.popup-account form button:hover{
+    background: #6382ae;
+}
+/* Button switches */
+.toggle-button-cover {
+    display: table-cell;
+    position: relative;
+    width: 5rem;
+    height: 0;
+}
+.button-cover {
+    margin: 0;
+}
+.button-cover, .knobs, .layer {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+}
+.button {
+    position: relative;
+    top: 8%;
+    width: 40px;
+    height: 17px;
+    margin: 20px auto 0 auto;
+    box-sizing: border-box;
+}
+.button.r, .button.r .layer {
+    border-radius: 100px;
+}
+.checkbox {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    margin: 0;
+    opacity: 0;
+    cursor: pointer;
+    z-index: 3;
+}
+.knobs {
+    z-index: 2;
+}
+.layer {
+    width: 100%;
+    background-color: #c9d4e4;
+    transition: 0.3s ease all;
+    z-index: 1;
+}
+.knobs:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 17px;
+    height: 17px;
+    color: #fff;
+    font-size: 10px;
+    font-weight: bold;
+    line-height: 1;
+    text-align: center;
+    padding: 0;
+    background-color: #5d7ba6;
+    border-radius: 50%;
+    transition: 0.3s cubic-bezier(0.18, 0.89, 0.35, 1.15) all;
+}
+.button-1 .checkbox:checked + .knobs:before {
+    content: '';
+    left: 23px;
+    background-color: #254572;
+}
+.button-1 .checkbox:checked ~ .layer {
+    background-color: #6382ae;
+}
+.button-1 .knobs, .button-1 .knobs:before, .button-1 .layer {
+    transition: 0.3s ease all;
+}
+/* end Button switches */
+
+/*END popup registration*/
+
+/*sign-in*/
+.login-popup {
+    position: relative;
+    width: auto;
+    max-width: 630px;
+    margin: 20px auto;
+    background: #fff;
+    border-radius: 6px;
+    border-bottom: 7px solid #3e506a;
+    padding-top: 2rem;
+
+}
+.login-popup .border-down{
+    border-bottom: 7px solid #435c7f;
+}
+.login-header{
+    background: url("../img/png/bg-sign-up.png") no-repeat;
+    background-position: top center;
+    padding: 2rem 0;
+    text-align: center;
+}
+.login-header h4{
+    text-transform: uppercase;
+    font-size: 1.9rem;
+    margin: 0.5rem 0 3rem;
+    color: #212832;
+}
+.login-popup form{
+    padding: 0 9rem;
+}
+.login-popup form .form-control{
+    text-align: center;
+    text-transform: uppercase;
+    border: 1px solid #435c7f;
+    border-radius: 3rem;
+    padding: 1.6rem;
+    font-size: 12px;
+    color: #2a3d59;
+    margin: 1rem 0 0;
+}
+.login-popup form .form-control:hover{
+    border: 1px solid #2ebf60;
+}
+.login-header button {
+    margin-bottom: 2rem;
+}
+.login-header form a{
+    text-decoration: underline;
+    color:#1d3b66;
+}
+.login-header p{
+    font-size: 14px;
+    color:#2a3d59;
+    margin-bottom: 1rem;
+}
+.login-header a{
+    text-decoration: underline;
+    font-size: 14px;
+    color: #2ebf60;
+    margin-bottom: 1rem;
+}
+.login-header a:hover{
+    color:#2a3d59;
+}
+.login-header .form-check {
+    display: flex;
+    justify-content: center;
+}
+.select2-container--default .select2-selection--single {
+    border: 1px solid #2a3d59;
+    border-radius: 40px;
+}
+.select2-container--default .select2-selection--single:hover{
+    border: 1px solid #2ebf60;
+}
+.select2-container .select2-selection--single {
+    height: 53px;}
+.select2-container .select2-selection--single .select2-selection__rendered {
+    padding-top: 14px;
+    text-transform: uppercase;
+    font-size: 12px;
+}
+.select2-container--default .select2-selection--single .select2-selection__arrow {
+    content: url(../img/png/arrow-btn.png);
+    position: absolute;
+    top: 23px;
+    right: 23px;
+    height: 7px;
+    width: 12px;
+}
+/*END sign-in*/
+
+/*style checkbox*/
+.form-check .checkbox {
+    display: none;
+}
+.form-check .checkbox-custom {
+    position: relative;
+    width: 20px;
+    height: 20px;
+    border: 1px solid  #254572;
+    border-radius: 3px;
+}
+.form-check .checkbox-custom,
+.form-check .label {
+    display: inline-block;
+    vertical-align: middle;
+}
+.form-check .checkbox:checked + .checkbox-custom::before {
+    content: "\2714";
+    display: block;
+    position: absolute;
+    top: 2px;
+    right: 2px;
+    bottom: 2px;
+    left: 2px;
+}
+
+/*END style checkbox*/
+
+/*qualification*/
+.qualification{
+
+}
+.qualification-block{
+    background: url("../img/png/qualification.png") no-repeat;
+   background-position: top center;
+
+}
+.qualification-block h1 {
+    font-family: Helveticaneuecyr-Bold, sans-serif;
+    font-size: 3.1rem;
+    color: #212832;
+    padding: 3rem 0 0 0;
+    text-align: center;
+}
+.qualification-text {
+     margin: 3.5rem 0 5rem;
+}
+.qualification-text h5{
+    font-family: Helveticaneuecyr-Roman, sans-serif;
+    font-size: 1.2rem;
+    color:#fff;
+    margin-bottom: 1rem;
+}
+.qualification-text p{
+    font-family: Helveticaneuecyr-Light, sans-serif;
+    font-size: 1.1rem;
+    color:#fff;
+    padding: 0 9rem;
+}
+.qualification-text a{
+    margin: 1rem 0 -2rem;
+    padding: 1rem 2.6rem;
+    box-shadow: 0 5px 10px #d4f0e3;
+}
+.qualification-account-title .qualification-bold-text p{
+    font-family: Helveticaneuecyr-Medium, sans-serif;
+    color: #2b3b53;
+    font-size: 18px;
+    padding: 0 0 0 2rem;
+}
+.qualification-question{
+    margin: 2rem;
+    padding: 2rem;
+    background: #fff;
+    box-shadow: 0 0 20px #e7f8ef;
+}
+.qualification-question img {
+    float: left;
+    width: 5rem;
+    height: 5rem;
+    margin: 0 2rem 0 1rem;
+}
+.qualification-question h5 {
+    font-family: Helveticaneuecyr-Medium, sans-serif;
+    font-size: 1.7rem;
+    color:#2b3b53;
+    margin: 1rem 0;
+}
+.qualification-question p {
+    font-family: Helveticaneuecyr-Light, sans-serif;
+    font-size: 1.1rem;
+    color:#2b3b53;
+}
+.qualification-question p a{
+    text-decoration: underline;
+    color:#10ab5e;
+}
+.qualification-question p a:hover{
+    color:#2b3b53;
+}
+.qualification-account-title .get-account-item {
+    border-bottom: 9px solid #bbeacc;
+}
+.ql-advantages{
+    background: url(../img/png/bg-advantages.png);
+    background-size: 100% 100%;
+    padding: 4rem 0;
+    text-align: center;
+}
+.ql-advantages h1{
+    font-size: 3rem;
+}
+.ql-advantages .live-account-item svg{
+    fill: #2ebf60;
+    width: 3.8rem;
+    height: 3.8rem;
+    margin: 2rem 0 1rem;
+}
+
+/*ql-selection*/
+.ql-selection{
+    background-image: linear-gradient(to bottom	,  #36537c, #3d587d);
+    padding: 4rem 0;
+    text-align: center;
+    color:#fff;
+}
+.ql-selection h1{
+    font-family: Helveticaneuecyr-Bold, sans-serif;
+    font-size: 3.1rem;
+    margin-bottom: 2rem;
+}
+.selection-table table thead tr{
+    font-family: Helveticaneuecyr-Medium, sans-serif;
+    font-size: 1.9rem;
+    background: #2f4769;
+}
+.selection-table table tbody{
+    font-family: Helveticaneuecyr-Light, sans-serif;
+    font-size: 1rem;
+    background: #3b567d;
+}
+.selection-table .table td, .table th {
+    padding: 1.2rem 0.5rem;
+    vertical-align: bottom;}
+
+.selection-table .table-bordered td, .table-bordered th {
+    border: 2px solid #2f4769;
+}
+.selection-table .table-bordered td:nth-child(1) {
+    text-align: right !important;
+    padding-right: 1.5rem !important;
+}
+.selection-table .table thead tr th:nth-child(1){
+    background: transparent !important;
+}
+.selection-table .table-bordered td:nth-child(2){
+    background-color: #344e72;
+}
+.selection-table .table-bordered td:nth-child(2), .table-bordered th:nth-child(2) {
+    border-left-color: #38547c !important;
+    border-left-style: solid; /* Стиль линии */
+    border-left-width: 3px;  /* Толщина линии */
+}
+.selection-table .table-bordered td:nth-child(3), .table-bordered th:nth-child(3) {
+    border-left-color: #38547c !important;
+    border-left-style: solid; /* Стиль линии */
+    border-left-width: 3px;  /* Толщина линии */
+}
+.selection-table .table-bordered td:nth-child(4), .table-bordered th:nth-child(4) {
+    border-right-style: solid; /* Стиль линии */
+    border-right-width: 3px;  /* Толщина линии */
+    border-right-color: #19b15e !important;
+    border-left-color: #19b15e !important;
+    border-left-style: solid; /* Стиль линии */
+    border-left-width: 3px;  /* Толщина линии */
+    background: rgba(71, 99, 139, 0.7);
+}
+.table-bordered th:nth-child(4) {
+   color: #5bfda6;
+    border-top: 3px solid #19b15e;
+    border-bottom: 3px solid transparent !important;
+}
+.selection-table .table-bordered td:nth-child(6), .table-bordered th:nth-child(6) {
+    border-left-color: #38547c !important;
+    border-left-style: solid; /* Стиль линии */
+    border-left-width: 3px;  /* Толщина линии */
+}
+.selection-table .table thead th {
+    border-bottom: transparent;
+}
+.selection-table .table td a {
+    padding: 1rem 3.1rem;
+    margin: 1.5rem 0;
+    font-size: 0.8rem;
+}
+/*END ql-selection*/
+
+/*test-trader*/
+.test-trader{
+    padding: 5rem 0;
+}
+.test-trader .note,
+.test-trader ul li span{
+    font-family: Helveticaneuecyr-Light, sans-serif;
+    color:#4a72aa;
+    font-size: 14px;
+    margin-left: 2rem;
+}
+.test-trader .table{
+    margin: 3rem 0 1rem;
+    text-align: center;
+}
+.test-trader .table thead th {
+    font-family: Helveticaneuecyr-Medium, sans-serif;
+    vertical-align: baseline;
+    border-bottom: none;
+    background: #3d587d;
+    color:#fff;
+    font-size: 1rem;
+}
+.test-trader .table tbody td {
+    font-family: Helveticaneuecyr-Medium, sans-serif;
+    vertical-align: bottom;
+    color:#576172;
+    font-size: 15px;
+    padding: 1.2rem 0;
+    border-top: 1px dotted #b2b4b8;
+}
+.test-trader .stripe{
+    background: #f2f4f9;
+}
+/*END test-trader*/
+
+/*compare-rules*/
+.compare-rules{
+    padding: 1rem 0 4rem;
+    text-align: center;
+}
+.compare-rules h1{
+    font-size: 3.1rem;
+    color: #212832;
+}
+.compare-rules h1 span{
+    font-family: Helveticaneuecyr-Bold, sans-serif;
+}
+.compare-rules h3{
+    font-size: 1.2rem;
+    color: #2a3f5e;
+    padding: 1rem 0 3rem 0;
+    text-transform: uppercase;
+    line-height: 24px;
+}
+.compare-rules-block2,
+.compare-rules-block {
+    border: 2px solid #19b15e;
+    border-radius: 5px;
+    padding: 2rem;
+}
+.compare-rules-block2 h4,
+.compare-rules-block h4{
+    font-family: Helveticaneuecyr-Bold, sans-serif;
+    color:#2ebf60;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+.compare-rules-block2 ul li,
+.compare-rules-block ul li{
+    font-family: Helveticaneuecyr-Light, sans-serif;
+    list-style: none;
+    color:#212832;
+    font-size: 1rem;
+    margin: 1rem 0;
+}
+.compare-rules-block2 ul li p,
+.compare-rules-block ul li p{
+    padding: 0.5rem 0 0;
+    line-height: 24px;
+}
+.compare-rules-block2{
+    border: 2px solid #3d587d;
+}
+.compare-rules-block2 h4{
+    color:#3d587d;
+}
+/*END compare-rules*/
+
+/*financing*/
+.financing{
+    padding: 0 0 4rem 0;
+}
+.financing .ql-account-item2{
+    border-bottom: 9px solid #ffe4ad;
+    background-color: #fefdf6;
+}
+.ql-account-item2 .border-down {
+    background: #ffd175;
+}
+.ql-account-item2 h3 {
+    text-shadow: 0 0 10px #ff8200;
+    background: linear-gradient(180deg, #ff8200, #ffac00 );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.ql-account-item2 h5 {
+    font-family: Helveticaneuecyr-Bold, sans-serif;
+    color: #ffac00;
+    font-size: 3.1rem;
+}
+.ql-account-item2 .get-account-block2 img{
+    width: 70px;
+    height: 66px;
+}
+.financing .test-trader {
+    width: 81%;
+    margin: 0 auto;
+    padding: 0;
+}
+.financing .test-trader p {
+    font-family: Helveticaneuecyr-Light, sans-serif;
+    font-size: 14px;
+    color:#2b3b53;
+    text-align: center;
+    line-height: 22px;
+    margin: 2rem 0 0 0;
+}
+
+/*END financing*/
+
+/*END qualification page*/
+
+/*contact*/
+.contact{
+    box-shadow: 0 0 140px #fbfcfb;
+}
+.contact .registration{
+    display: inline;
+}
+.contact .registration .btn{
+    font-size: 1rem;
+    color:#324c70;
+    text-decoration: underline;
+    margin-left: 1rem;
+}
+.contact .registration .btn:hover{
+    color: #10ab5e;
+}
+.contact-form{
+    background: url(../img/png/bg-contacts.png) no-repeat;
+    background-position: top center;
+    margin: 0 0 30rem 0;
+}
+.trade h1,
+.contact-form h1{
+    font-family: Helveticaneuecyr-Bold, sans-serif;
+    font-size: 3.1rem;
+    color: #212832;
+    padding: 3rem 0 4rem 0;
+    text-align: center;
+}
+.contact-form ul li,
+.contact-form ul li a{
+    color: #212832;
+}
+.contact-form .form-block{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.contact-form h3{
+   color: #2a3d59;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+.contact-form .form-block input{
+   border: 1px solid #6382ae;
+    border-radius: 40px;
+    padding: 1rem 2rem ;
+    text-align: center;
+    height: 3.5rem;
+    width: 21rem ;
+    font-size: 12px;
+    color: #2a3d59;
+    text-transform: uppercase;
+    margin: 1rem 0;
+}
+.contact-form .form-block textarea:hover,
+.contact-form .form-block input:hover{
+    border: 1px solid #28bb60;
+    color: #2a3d59;
+}
+.contact-form .form-block textarea{
+    border: 1px solid #6382ae;
+    border-radius: 40px;
+    padding: 1rem 2rem 0 ;
+    text-align: center;
+    font-size: 12px;
+    color: #2a3d59;
+    text-transform: uppercase;
+    margin: 0.8rem 0;
+    resize: none ;
+}
+.contact-form .form-group {
+    margin-bottom: 0;
+}
+.contact-form button{
+    padding: 1rem 3.5rem;
+    width: 17rem;
+}
+.contact-form .form-check label{
+    margin: 1rem 0 1rem 1rem;
+    color: #2a3d59;
+    font-size: 0.9rem;
+}
+.contact-form .form-check label a{
+    text-decoration: underline;
+    color: #1d3b66;
+}
+/*END contact*/
+
+/*trade*/
+.trade{
+    background: url(../img/png/bg-trader.png) no-repeat;
+    background-position: top center;
+    margin: 0 0 3rem 0;
+}
+.trade .row div{
+    padding: 0;
+}
+.trade-conditions{
+    margin: 2rem 0;
+}
+.trade-conditions{
+    position: relative;
+    margin: 4rem 0 0;
+    border-bottom: 7px solid #bbeacc;
+}
+.trade-conditions .border-down{
+    background: #8ddca9;
+    height: 7px;
+    border: none;
+    border-radius: 0;
+}
+.trade-conditions ul li{
+    list-style: none;
+    height: 3.8rem;
+    /*padding: 1rem 0;*/
+}
+.popover-body {
+    margin: -8rem 0 0 -0.5rem;
+    padding: .5rem 0.5rem 0.5rem 1.5rem;
+    color: #fff;
+    background: #324c70;
+    border-radius: 5px;
+}
+.popover .arrow {
+    display: none;
+}
+.trade-conditions .trade-qualification{
+    background: #02a25c;
+    padding: 0.95rem 2rem;
+    border-radius: 5px 0 0 5px;
+}
+.trade-conditions ul li h2 {
+    font-family: Helveticaneuecyr-Light, sans-serif;
+    font-size: 1.9rem;
+    color: #fff;
+    text-transform: uppercase;
+}
+.trade-cond-text{
+    display: none;
+    font-family: Helveticaneuecyr-Medium, sans-serif;
+    background: none;
+    color: #fff;
+    padding: 0.44rem 0;
+    font-size: 16px;
+}
+.trade-conditions ul li h2 span{
+    margin: 0 1rem;
+}
+.trade-conditions ul li h5{
+    font-family: Helveticaneuecyr-Medium, sans-serif;
+    font-size: 1.1rem;
+    color:#2b3b53;
+    margin-left: 1rem;
+    padding-top: 1rem;
+}
+.trade-conditions-header{
+    background: #f9fffb;
+}
+.trade-conditions-dark2,
+.trade-conditions-dark{
+    background: #effbf5;
+    border-bottom: 2px solid #fff;
+    border-radius: 7px;
+    padding: 1.8rem 0 0 0;
+}
+.trade-conditions-light2,
+.trade-conditions-light{
+    background: #f9fffb;
+    border-bottom: 2px solid #fff;
+    border-radius: 5px;
+    padding: 1.8rem 0 0 0;
+}
+.trade-conditions ul li p{
+    font-family: Helveticaneuecyr-Light, sans-serif;
+    font-size: 1.1rem;
+    color:#2b3b53;
+    margin-left: 1rem;
+}
+.trade-conditions ul li p strong{
+    font-family: Helveticaneuecyr-Medium, sans-serif;
+}
+.trade-conditions ul li p sup{
+    font-family: Helveticaneuecyr-Medium, sans-serif;
+    background: #2b3b53;
+    color: #fff;
+    width: 1.2rem;
+    height: 1.2rem;
+    padding: 1px 6px;
+    border-radius: 50%;
+}
+
+/*popover*/
+.qs {
+    cursor: default;
+    position: relative;
+    text-align: center;
+ }
+
+.popover {
+    background-color: rgba(50, 76, 112, 0.9);
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.4);
+    color: #fff;
+    display: none;
+    font-size: 12px;
+    left: 1rem;
+    padding: 7px 10px 7px 2rem;
+    position: absolute;
+    width: 200px;
+    height: auto;
+    z-index: 4;
+    margin: -8rem 0 0 -1.2rem;
+}
+.qs:hover .popover{
+    display: block;
+    -webkit-animation: fade-in .1s linear 1, move-up .1s linear 1;
+    -moz-animation: fade-in .1s linear 1, move-up .1s linear 1;
+    -ms-animation: fade-in .1s linear 1, move-up .1s linear 1;
+}
+
+
+
+@-webkit-keyframes fade-in {
+    from   { opacity: 0; }
+    to { opacity: 1; }
+}
+@-moz-keyframes fade-in {
+    from   { opacity: 0; }
+    to { opacity: 1; }
+}
+@-ms-keyframes fade-in {
+    from   { opacity: 0; }
+    to { opacity: 1; }
+}
+@-webkit-keyframes move-up {
+    from   { bottom: 30px; }
+    to { bottom: 42px; }
+}
+@-moz-keyframes move-up {
+    from   { bottom: 30px; }
+    to { bottom: 42px; }
+}
+@-ms-keyframes move-up {
+    from   { bottom: 30px; }
+    to { bottom: 42px; }
+}
+
+/*END popover*/
+
+.trade-conditions ul li ul{
+    border-radius: 0 5px 0 5px;
+}
+.trade-conditions ul .trade-header-item{
+    background: #058b50;
+    border-radius: 0 5px 5px 0;
+}
+.trade-conditions ul li ul li{
+    font-family: Helveticaneuecyr-Medium, sans-serif;
+    color: #fff;
+    padding: 1.44rem 0.9rem;
+    font-size: 16px;
+}
+.trade-conditions ul li ul li time{
+    font-family: Helveticaneuecyr-Light, sans-serif;
+    margin: 0 0.2rem;
+}
+.trade-conditions ul li img{
+    width: 25px;
+    height: 25px;
+    margin-left: 1rem;
+}
+.trade-conditions-dark2{
+    background: #e3f7ed;
+    padding: 1rem 0 0 0;
+}
+.trade-conditions-light2{
+    background: #f4fdf8;
+    padding: 1rem 0 0 0;
+}
+.trading-balance{
+    font-family: Helveticaneuecyr-Light, sans-serif;
+    font-size: 1.1rem;
+    margin: 1rem 0 4rem;
+    text-align: right;
+}
+.trading-balance span{
+    font-family: Helveticaneuecyr-Bold, sans-serif;
+    font-size: 1.5rem;
+    margin: 1rem 1rem 4rem;
+    text-align: right;
+}
+.trading-history{
+    text-align: center;
+    padding: 1rem 0 3rem;
+}
+.trading-history h3{
+    font-family: Helveticaneuecyr-Medium, sans-serif;
+    font-size: 1.5rem;
+    color: #fff;
+    padding: 1rem 0 1.5rem;
+    text-transform: uppercase;
+    background: #294366;
+}
+.trading-history .table thead{
+    font-family: Helveticaneuecyr-Medium, sans-serif;
+    font-size: 1rem;
+    color: #fff;
+    padding: 1rem 0 1.5rem;
+    background: #7a8da6;
+}
+.trading-history .table th {
+    border-top: none;
+}
+.table thead th {
+    border-bottom: none;
+}
+.trading-history-color{
+    background: #f2f4f9;
+}
+.table td{
+    font-size: 1rem;
+    color: #576172;
+    padding: 1rem;
+    border-top: none;
+    border-bottom: 1px dotted #b2b4b8;
+}
+.grafic{
+    text-align: center;
+}
+.grafic img {
+    width: 70%;
+    margin-bottom: 30rem;
+    margin-top: 2rem;
+}
+/*END trade*/
+
+
+
+/*media*/
+@media screen and (max-width: 1299px) {
+    .menu .navbar-dark .navbar-nav .nav-link {
+        padding: 0 1rem;
+    }
+    .about-target-grafic {
+        padding: 0 ;
+    }
+}
+@media screen and (max-width: 1200px) {
+    .header-title {
+        margin: 6.5rem 0;
+    }
+    .header-menu {
+        padding: 0 1rem;
+    }
+    footer {
+        background: #212e40;}
+
+     /*about*/
+    .about-block img {
+        margin-left: 0;}
+    .about-target-text {
+        padding-bottom: 1rem;
+    }
+    /*qualification*/
+    .selection-table .table td a {
+        padding: 1rem 1.1rem;}
+
+    /*contact*/
+    .contact-form ul li svg{
+        margin: 0 1rem 0 0;
+    }
+    .contact-form .form-block {
+        justify-content: center;
+    }
+    .contact-form .form-block textarea {
+        width: 21rem;
+    }
+    .contact-form .form-check {
+        justify-content: center;
+        flex-direction: column;
+        text-align: -webkit-center;
+    }
+    /*EBD contact*/
+
+}
+@media screen and (max-width: 992px) {
+    .menu .navbar-dark .navbar-nav .nav-link {
+        padding: 0 0.5rem;
+    }
+    .logo p {
+        margin-top: 0.5rem;
+        font-size: 1rem;}
+
+        /*about*/
+    .about-target{
+        background: #2c415f;}
+    .about-target-grafic{
+        order: 2;
+    }
+    /*qualification*/
+    .qualification-text p {
+        padding: 0 1rem;
+    }
+    .financing .test-trader {
+        width: 100%;}
+
+    /*trade*/
+    .logo a p {
+        font-size: 1rem;}
+
+}
+@media screen and (max-width: 768px) {
+    .header {
+        background: none;
+        padding: 2.3rem 0;
+    }
+    .header-title {
+        margin: 1.5rem 0 4rem;}
+
+    .logo img {
+        margin: -0.5rem 0 0 0;
+    }
+    .logo p {
+        margin-top:0;}
+    .menu{
+        order:4;
+       width: 100%;
+    }
+    .navbar {
+        padding: 0;
+        margin: 2rem 0;
+        border-radius: 20px;
+        background: #10ab5e;
+    }
+    .navbar-dark .navbar-toggler {
+        border-color: transparent;
+    }
+    .navbar-nav {
+        padding: 0 1rem;
+    }
+    .menu .navbar-dark .navbar-nav .nav-link {
+        color: #fff;
+        font-size: 13px;
+        text-transform: uppercase;
+        padding: 1rem 2rem;
+        border-bottom: 1px solid #bdc3cd;
+    }
+    .menu .navbar-dark .navbar-nav .nav-link:hover{
+        color: #324c70;
+    }
+    .dashboard {
+        background: #2c415f;}
+
+    .live-account {
+    background: #37547c;}
+
+    .owl-nav button svg {
+        width: 17px;
+    }
+    .contact-form,
+    .qualify{
+        margin-bottom: 49rem;
+    }
+    .contact-form{
+        margin-bottom: 52rem;
+    }
+    footer {
+        height: auto;
+    }
+    .footer-menu{
+        display: flex;
+    }
+    .footer-menu .d-flex {
+       margin: 1rem 1rem 1rem 1.5rem ;
+    }
+    .footer-logo img{
+        padding: 0 1rem 0 1rem;
+    }
+
+    /*about*/
+    .about-block {
+        background: #39557c;}
+    .about-trade{
+        padding: 2rem 0;
+    }
+    /*qualification*/
+    .qualification-block {
+        background: #fff;}
+    .qualification-block h1{
+        padding: 0;
+    }
+    .ql-advantages {
+        background: #3b577d;}
+    .compare-rules-block2, .compare-rules-block {
+        margin-bottom: 1rem;
+    }
+    /*contact*/
+    .contact-form h3 {
+        margin-top: 2rem;
+    }
+    .contact-form .form-block input {
+        margin: 1rem 1rem;
+    }
+    .contact-form {
+        background: none;}
+    .contact-form h1 {
+        padding: 0 0 2rem 0;
+        text-align: center;
+    }
+
+    /*trade*/
+    .trade {
+       background: none;
+    }
+    .trade h1, .contact-form h1 {
+        padding: 0;
+    }
+    .grafic img {
+        width: 100%;
+        margin-bottom: 53rem;
+        margin-top: 0;
+    }
+    .trading-history .table thead {
+        font-size: 0.7rem;}
+    .trade-conditions ul li h2 {
+        font-size: 1rem;}
+    .trade-conditions ul li p {
+        line-height: 24px;
+        font-size: 0.8rem;}
+    .trade-conditions ul li ul li {
+        padding: 0.2rem 0.1rem;
+        font-size: 13px;
+    }
+    .trade-cond-text{
+        display: flex;
+        padding: 0.2rem 0.1rem;
+    }
+    .trade-header-item ul li{
+        display: none;
+    }
+    .trade-conditions ul li {
+        list-style: none;
+        height: 4.8rem;}
+    .trade-conditions .trade-qualification {
+        padding: 0.95rem 0.3rem;}
+    .trade-conditions ul li ul li time {
+        margin: 0;
+    }
+
+
+}
+@media screen and (max-width: 575px) {
+    .header-title h1, .qualification-block h1,
+    .crypto h1, .ql-selection h1,
+    .dashboard h1, .compare-rules h1,
+    .get-account-title h1, .ql-advantages h1,
+    .live-account h1, .trade h1,
+    .about-trade h1,
+    .qualify h1,
+    .about-target h1,
+    .about-block h1,
+    .get-account-item-img h5 {
+        font-size: 2.1rem;
+    }
+    .qualify a, .popup-form button,
+    .header-title a {
+        padding: 1.2rem 1.5rem;}
+
+    .live-account h1, .dashboard h1,
+    .get-account-title h1 {
+        margin: 0 0 1rem 0;
+    }
+    .about-advantages,
+    .live-account-item {
+        justify-content: center;
+    }
+    .crypto ul li hr {
+        width: 1rem;}
+    .carousel .carousel-user2, .carousel .carousel-user1 {
+        width: 100%;}
+
+    .about-block,
+    .carousel {
+        padding: 2rem 0;
+    }
+    .crypto {
+        padding: 2.2rem 0;
+    }
+    .social-networks{
+        order:2;
+    }
+    .footer-right {
+        padding: 1rem 2%;}
+
+    /*about*/
+    .about-target h1 {
+        margin: 3rem 0 3rem 0;
+    }
+    /*popup-registration*/
+    .popup-form {
+        padding: 1.5rem 0.5rem;}
+    .login-popup form {
+        padding: 0 1rem;
+    }
+    .login-header {
+        background: none;}
+    .login-header button {
+        padding: 1.2rem 1.5rem;
+    }
+
+    /*qualification*/
+    .qualification-text a {
+        padding: 1rem 0.3rem;}
+    .qualification-text a{
+        font-size: 0.7rem;}
+    .get-account-item-img h5 {
+        font-size: 1.5rem;
+    }
+    .get-account-item ul li {
+        padding: 1.5rem 1rem;
+    }
+    .compare-rules h3 {
+        font-size: 1rem;}
+
+}
+@media screen and (max-width: 400px) {
+    .get-account-item-img h5,
+    .header-title h1, .crypto h1 {
+        font-family: LatoBold, sans-serif;
+        font-size: 1.3rem;
+    }
+    /*qualification*/
+    .qualification-question img {
+        float: none;}
+    .contact-form .form-block input {
+        width: 18rem;}
+
+    /*trade*/
+    .selection-table .table td, .table th {
+        padding: 1.2rem 0.2rem;}
+    .trade-conditions ul li ul li time {
+        font-size: 0.7rem;
+    }
+    /*popover*/
+    .popover {
+        margin: -10rem 0 0 -3.2rem;
+    }
+
+
+}
